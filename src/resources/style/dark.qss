@@ -1,0 +1,71 @@
+/* Dark Theme */
+QMainWindow {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+#topBar {
+    background-color: #3c3c3c;
+    border-bottom: 1px solid #555555;
+}
+
+#logoLabel {
+    font-weight: bold;
+    font-size: 18px;
+    color: #e0e0e0;
+    margin: 5px;
+}
+
+QListWidget {
+    background-color: #2b2b2b;
+    border-right: 1px solid #555555;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+QListWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid #3c3c3c; /* 分隔线 */
+}
+
+QListWidget::item:hover {
+    background-color: #3c3c3c;
+}
+
+QListWidget::item:selected {
+    background-color: #4a76a8; /* 主色调 */
+    color: #ffffff;
+    border-left: 3px solid #64b5f6; /* 选中项左侧指示器 */
+}
+
+QPushButton {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    background-color: #4a4a4a;
+    color: #ffffff;
+}
+
+QPushButton:hover {
+    background-color: #5a5a5a;
+}
+
+QPushButton:pressed {
+    background-color: #3a3a3a;
+}
+
+QStatusBar {
+    background-color: #3c3c3c;
+    color: #cccccc;
+}
+
+/* 可选：为 QFrame 添加边框 */
+QFrame {
+    border: 1px solid #555555;
+}
+
+/* 可选：为 QWidget 添加背景色 */
+QWidget {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
